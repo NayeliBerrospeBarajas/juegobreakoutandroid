@@ -9,6 +9,20 @@ que hace el jugador.
 
 ---
 
+## Android
+
+[Descargar Juego Breakout.apk](<Juego Breakout.apk>)
+
+### Menú principal
+
+![Menú principal de Breakout Neon en Android](capturas/menu-android.jpeg)
+
+### Nivel 1 · Ciudad Neón
+
+![Nivel 1 con joystick y botones táctiles](capturas/nivel-1-android.jpeg)
+
+---
+
 ## 🎯 Qué hace el proyecto
 
 | Requisito de la práctica | Cómo se cumple |
@@ -295,7 +309,7 @@ Dos formas:
 5. *Pantalla*: **Edge to Edge / Immersive Mode** para que la *safe area* funcione.
 6. En el juego: **AJUSTES → Servidor** → `http://IP-DE-TU-PC:8000`
    (en el móvil `127.0.0.1` es el propio teléfono, no el PC).
-7. Exportar el **APK** y, si se quiere, subirlo a **Releases** del repositorio.
+7. Pulsa **Exportar proyecto** para generar un APK nuevo.
 
 ### Limitaciones en móvil (documentadas)
 
